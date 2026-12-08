@@ -5,6 +5,7 @@ type "npm -i" to install
 run commands
 ---------------------------------
 for linux run 'sudo npm index.js'
+
 for windows run 'npm index.js'
 
 
