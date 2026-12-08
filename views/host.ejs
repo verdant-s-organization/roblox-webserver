@@ -5,7 +5,7 @@
 Port = <%= serport %>
 Server = game:GetService("NetworkServer")
 RunService = game:GetService("RunService")
-Server:start(Port, 20)
+Server:start(Port)
 RunService:run()
 function onJoined(newPlayer)
 print ("An new connection was accepted.")
