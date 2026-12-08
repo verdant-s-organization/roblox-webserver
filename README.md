@@ -1,9 +1,10 @@
 probably the most shitty web server ever
-type "npm -i" to install
 
 ----------------------------------
-run commands
+commands
 ---------------------------------
+to install modules run 'mpn -i'
+
 for linux run 'sudo npm index.js'
 
 for windows run 'npm index.js'
