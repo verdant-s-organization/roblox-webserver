@@ -1,0 +1,11 @@
+plz = game.Players:createLocalPlayer(0)
+local run = game:service("RunService")
+local shittyassfix = string.gsub("<%= char %>", "&amp;", "&")
+
+plz.Name = "<%= username %>"
+plz.userId = <%= userid %>
+plz.CharacterAppearance = shittyassfix
+
+run:run()
+plz:LoadCharacter()
+
