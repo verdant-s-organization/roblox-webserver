@@ -5,7 +5,7 @@ do not use this for revivals!!!
 ---------------------------------
 commands
 ---------------------------------
-run 'npm -i' to install modules 
+run 'npm install' to install modules 
 
 for linux run 'sudo npm index.js' to install run the webserver
 
