@@ -16,8 +16,11 @@ for windows run 'npm index.js' to install run the webserver on windows (Not test
 config your host file
 ---------------------------------
 add robloxx.vk
+
 add www.robloxx.vk
+
 add assetgame.robloxx.vk
+
 add assetdelivery.robloxx.vk
 
 
