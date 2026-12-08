@@ -22,4 +22,9 @@ add assetgame.robloxx.vk
 
 add assetdelivery.robloxx.vk
 
-
+---------------------------------
+plans
+---------------------------------
+signing scripts on the fly
+have proper support for clients ranging from 2008-2017
+and a working toolbox
