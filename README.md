@@ -1,13 +1,15 @@
-probably the most shitty web server ever
+do not use this for revivals!!!
+---------------------------------------
 
-----------------------------------
+
+---------------------------------
 commands
 ---------------------------------
-to install modules run 'npm -i'
+run 'npm -i' to install modules 
 
-for linux run 'sudo npm index.js'
+for linux run 'sudo npm index.js' to install run the webserver
 
-for windows run 'npm index.js'
+for windows run 'npm index.js' to install run the webserver on windows (Not tested)
 
 
 ---------------------------------
