@@ -3,7 +3,7 @@ probably the most shitty web server ever
 ----------------------------------
 commands
 ---------------------------------
-to install modules run 'mpn -i'
+to install modules run 'npm -i'
 
 for linux run 'sudo npm index.js'
 
