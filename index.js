@@ -14,7 +14,7 @@ a.get('/asset/', (req, res) => {
    try {
      const shit = req.query.id
      if (shit.includes("../")) { // the code works so i dont care
-       res.send("hell no");
+       res.status(404).send("404");
      } else {
        const data = fs.readFileSync(`./asset/${shit}`);
        res.send(data);
@@ -29,9 +29,6 @@ a.use('/', e.static('pub'));
 a.get('/Game/MachineConfiguration.ashx', (re, res) => {
   res.send("Fuck You");
 });
-a.get('/Game/MachineConfiguration.ashx', (re, res) => {
-  res.send("Fuck You");
-});
 a.get('/game/GetCurrentUser.ashx', (re, res) => {
   res.send("Null");
 });
@@ -41,7 +38,7 @@ a.get('/My/Places.aspx', (re, res) => {
 a.get('/', (re, res) => {
   res.send('dave, stop sucking dick and actually make a good update for once!')
 });
-a.get('/Asset/CharacterFetch.ashx', (re, res) => {
+a.get('/Asset/CharacterFetch.ashx', (re, res) => { // THIS FOR TESTING I WILL REMOVE THIS I WHEN I AM DONE!!!
   res.send('http://www.robloxx.vk/asset/?id=2;http://www.robloxx.vk/bodycolors/?hc=3&lac=2&llc=4&rac=8&rlc=1&tc=6;http://www.robloxx.vk/asset/?id=390970950')
 });
 a.get('/IDE/ClientToolbox.aspx', (re, res) => {
