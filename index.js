@@ -57,13 +57,13 @@ a.get('/join', (re, res) => {
     const ip = re.query.ip
     const port = re.query.port
     const char = re.query.character
-    res.render('join', {userid: `${id}`, username: `${name}`, serip: `${ip}`, serport: `${port}`, char: `${char}`});
+    res.render('join', {userid: id, username: name, serip: ip, serport: port, char: char});
 });
 a.get('/solo', (re, res) => {
     const name = re.query.name
     const id = re.query.id
     const char = re.query.character
-    res.render('playsolo', {userid: `${id}`, username: `${name}`, char: `${char}`});
+    res.render('playsolo', {userid: id, username: name, char: char});
 });
 a.get('/bodycolors', (re, res) => {
     const hc = re.query.hc
@@ -72,7 +72,7 @@ a.get('/bodycolors', (re, res) => {
     const llc = re.query.llc
     const rlc = re.query.rlc
     const tc = re.query.tc
-    res.render('bodycolors', {headcolor: `${hc}`, leftarmcolor: `${lac}`, leftlegcolor: `${llc}`, rightarmcolor: `${rac}`, rightlegcolor: `${rlc}`, torsocolor: `${tc}`});
+    res.render('bodycolors', {headcolor: hc, leftarmcolor: lac, leftlegcolor: llc, rightarmcolor: rac, rightlegcolor: rlc, torsocolor: tc});
 });
 a.get('/characterfetch', (re, res) => {
     const char = re.query.character
@@ -80,7 +80,7 @@ a.get('/characterfetch', (re, res) => {
 });
 a.get('/host', (re, res) => {
     const port = re.query.port
-    res.render('host', {serport: `${port}`});
+    res.render('host', {serport: port});
 });
 
 
