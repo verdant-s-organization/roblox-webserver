@@ -2,7 +2,7 @@ const e = require('express');
 const fs = require('fs');
 const u = require('util');
 const a = e();
-const porn = 80;
+const p = 80;
 
 a.set('view engine', 'ejs');
 a.use((re, res, nex) => {
@@ -29,6 +29,14 @@ a.use('/', e.static('pub'));
 a.get('/Game/MachineConfiguration.ashx', (re, res) => {
   res.send("Fuck You");
 });
+
+a.get('/Game/join.ashx', (re, res) => {
+  res.render('game/join.ejs')
+});
+a.get('/Game/gameserver.ashx', (re, res) => {
+  res.render('game/gameserver.ejs')
+});
+
 a.get('/game/GetCurrentUser.ashx', (re, res) => {
   res.send("Null");
 });
@@ -44,12 +52,6 @@ a.get('/Asset/CharacterFetch.ashx', (re, res) => { // THIS FOR TESTING I WILL RE
 a.get('/IDE/ClientToolbox.aspx', (re, res) => {
   res.render("toolbox.ejs");
 });
-
-a.get('/game/logout.aspx', (re, res) => {
-  res.redirect('/')
-});
-
-
 
 a.get('/join', (re, res) => {
     const name = re.query.name
@@ -83,8 +85,6 @@ a.get('/host', (re, res) => {
     res.render('host', {serport: port});
 });
 
-
-
-a.listen(porn, () => {
-    console.log(`I am fucking running on ${porn}`); // porn is very verdant.
+a.listen(p, () => {
+    console.log(`I am fucking running on ${p}`);
 });
